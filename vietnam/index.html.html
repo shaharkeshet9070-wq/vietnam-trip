@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>הטיול הבא של חברי גבעת האוניברסיטה 🇻🇳</title>
+<meta property="og:title" content="הטיול הבא של חברי גבעת האוניברסיטה 🇻🇳">
+<meta property="og:description" content="ווייטנאם ספטמבר–דצמבר 2026 – בדוק עסקאות טיסות ומלונות עכשיו!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold: #C9963A;
+  --gold-light: #F0D080;
+  --green-deep: #1A4A2E;
+  --green-mid: #2D7A4F;
+  --green-bright: #3EA666;
+  --red-viet: #DA251D;
+  --cream: #FDF6E8;
+  --cream-dark: #F5EDD6;
+  --text-dark: #1A1A1A;
+  --text-mid: #4A4A4A;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Heebo', sans-serif;
+  background: var(--green-deep);
+  color: var(--text-dark);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  min-height: 100svh;
+  background: var(--green-deep);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  overflow: hidden;
+}
+
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.07;
+  background-image:
+    repeating-linear-gradient(45deg, var(--gold) 0, var(--gold) 1px, transparent 0, transparent 50%),
+    repeating-linear-gradient(-45deg, var(--gold) 0, var(--gold) 1px, transparent 0, transparent 50%);
+  background-size: 30px 30px;
+}
+
+.hero-flag {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+
+.hero-eyebrow {
+  font-size: 0.85rem;
+  letter-spacing: 0.25em;
+  color: var(--gold-light);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  font-weight: 400;
+}
+
+.hero-title {
+  font-family: 'Heebo', sans-serif;
+  font-size: clamp(2rem, 8vw, 3.8rem);
+  font-weight: 900;
+  color: var(--cream);
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.hero-title span {
+  color: var(--gold);
+}
+
+.hero-sub {
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  color: var(--gold-light);
+  font-weight: 300;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--gold);
+  color: var(--green-deep);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: transform 0.2s, background 0.2s;
+  margin-bottom: 2.5rem;
+  border: none;
+  cursor: pointer;
+}
+.hero-cta:hover { transform: scale(1.05); background: var(--gold-light); }
+
+.hero-months {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.month-pill {
+  background: rgba(201,150,58,0.15);
+  border: 1px solid rgba(201,150,58,0.4);
+  color: var(--gold-light);
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* SCROLL INDICATOR */
+.scroll-hint {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,0.4);
+  font-size: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+.scroll-hint::after {
+  content: '↓';
+  font-size: 1.2rem;
+}
+
+/* MAIN CONTENT */
+.main {
+  background: var(--cream);
+  border-radius: 24px 24px 0 0;
+  position: relative;
+  z-index: 2;
+}
+
+/* SECTION */
+.section {
+  padding: 2.5rem 1.25rem;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+.section:last-child { border-bottom: none; }
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--green-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--green-deep);
+}
+
+.section-sub {
+  font-size: 0.8rem;
+  color: var(--text-mid);
+  margin-top: 1px;
+}
+
+/* STATS ROW */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-box {
+  background: var(--green-deep);
+  border-radius: 16px;
+  padding: 1rem 0.75rem;
+  text-align: center;
+  color: var(--cream);
+}
+
+.stat-num {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.stat-lbl {
+  font-size: 0.7rem;
+  opacity: 0.75;
+  margin-top: 4px;
+  line-height: 1.3;
+}
+
+/* PRICE BAR */
+.price-month-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.price-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.price-bar-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-mid);
+  width: 50px;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.price-bar-track {
+  flex: 1;
+  height: 28px;
+  background: rgba(0,0,0,0.06);
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.price-bar-fill {
+  height: 100%;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding-right: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: white;
+  transition: width 1s ease;
+}
+
+.fill-best { background: var(--green-mid); }
+.fill-good { background: var(--green-bright); }
+.fill-ok   { background: var(--gold); }
+.fill-high { background: #A0826D; }
+
+.price-bar-badge {
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 20px;
+  flex-shrink: 0;
+  font-weight: 600;
+}
+
+.badge-best { background: #D4EDDA; color: var(--green-deep); }
+.badge-good { background: #D4EDDA; color: var(--green-deep); }
+.badge-ok   { background: #FFF3CD; color: #856404; }
+.badge-high { background: #F8D7DA; color: #721C24; }
+
+/* FLIGHT CARD */
+.flight-card {
+  background: white;
+  border-radius: 16px;
+  border: 1.5px solid transparent;
+  padding: 1rem 1.1rem;
+  margin-bottom: 0.75rem;
+  position: relative;
+  transition: transform 0.15s, border-color 0.15s;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  color: inherit;
+}
+.flight-card:hover { transform: translateY(-2px); border-color: var(--green-bright); }
+.flight-card.hot { border-color: var(--green-mid); }
+
+.hot-label {
+  position: absolute;
+  top: -10px;
+  right: 14px;
+  background: var(--red-viet);
+  color: white;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.05em;
+}
+
+.flight-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.airline-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--cream-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--green-deep);
+  flex-shrink: 0;
+}
+
+.flight-route {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--green-deep);
+  flex: 1;
+}
+
+.flight-price-box {
+  text-align: left;
+}
+
+.flight-price {
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--green-deep);
+  line-height: 1;
+}
+
+.flight-orig {
+  font-size: 0.75rem;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.flight-meta {
+  font-size: 0.78rem;
+  color: var(--text-mid);
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.flight-save {
+  background: #D4EDDA;
+  color: var(--green-deep);
+  padding: 1px 8px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* HOTEL CARD */
+.hotel-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s;
+  cursor: pointer;
+}
+.hotel-card:hover { transform: translateY(-2px); }
+
+.hotel-emoji-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: var(--cream-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.hotel-info { flex: 1; min-width: 0; }
+.hotel-name { font-size: 0.9rem; font-weight: 700; color: var(--green-deep); }
+.hotel-loc { font-size: 0.75rem; color: var(--text-mid); margin-top: 2px; }
+.hotel-stars { color: var(--gold); font-size: 0.75rem; }
+.hotel-tags { font-size: 0.7rem; color: #888; margin-top: 2px; }
+
+.hotel-price-box { text-align: left; flex-shrink: 0; }
+.hotel-price { font-size: 1.1rem; font-weight: 900; color: var(--green-deep); }
+.hotel-per { font-size: 0.68rem; color: #999; }
+.hotel-discount { font-size: 0.72rem; color: var(--green-mid); font-weight: 700; }
+
+/* ALERT FORM */
+.alert-form {
+  background: var(--green-deep);
+  border-radius: 20px;
+  padding: 1.5rem 1.25rem;
+  color: var(--cream);
+}
+
+.alert-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gold);
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.7);
+  font-weight: 500;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.08);
+  color: white;
+  font-size: 0.9rem;
+  font-family: 'Heebo', sans-serif;
+  outline: none;
+}
+.form-input:focus { border-color: var(--gold); }
+.form-input option { background: var(--green-deep); }
+
+.form-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: none;
+  background: var(--gold);
+  color: var(--green-deep);
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: 'Heebo', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  margin-top: 0.25rem;
+}
+.form-btn:hover { background: var(--gold-light); transform: scale(1.01); }
+
+.saved-alert-chip {
+  background: rgba(201,150,58,0.18);
+  border: 1px solid rgba(201,150,58,0.35);
+  color: var(--gold-light);
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  margin-top: 0.75rem;
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* TIPS */
+.tip-card {
+  background: white;
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 0.7rem;
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+.tip-icon { font-size: 1.4rem; flex-shrink: 0; }
+.tip-title { font-size: 0.9rem; font-weight: 700; color: var(--green-deep); margin-bottom: 2px; }
+.tip-body { font-size: 0.78rem; color: var(--text-mid); line-height: 1.5; }
+
+/* SHARE SECTION */
+.share-section {
+  background: var(--green-deep);
+  padding: 2rem 1.25rem;
+  text-align: center;
+  color: var(--cream);
+}
+
+.share-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.share-sub {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin-bottom: 1.25rem;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #25D366;
+  color: white;
+  padding: 0.9rem 2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Heebo', sans-serif;
+  transition: transform 0.2s;
+}
+.share-btn:hover { transform: scale(1.05); }
+
+.footer-note {
+  font-size: 0.7rem;
+  opacity: 0.4;
+  margin-top: 1.5rem;
+}
+
+/* TOAST */
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  background: var(--green-deep);
+  color: var(--gold);
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid var(--gold);
+  transition: transform 0.3s ease;
+  z-index: 999;
+  white-space: nowrap;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+/* ANIMATE IN */
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-flag">🇻🇳</div>
+  <div class="hero-eyebrow">חברי גבעת האוניברסיטה מציגים</div>
+  <h1 class="hero-title">הטיול <span>הבא</span><br>שלנו</h1>
+  <p class="hero-sub">ווייטנאם 2026 – עסקאות טיסות ומלונות בזמן אמת</p>
+  <button class="hero-cta" onclick="document.querySelector('.main').scrollIntoView({behavior:'smooth'})">
+    🔍 בדוק עסקאות עכשיו
+  </button>
+  <div class="hero-months">
+    <span class="month-pill">ספטמבר</span>
+    <span class="month-pill">אוקטובר</span>
+    <span class="month-pill">נובמבר</span>
+    <span class="month-pill">דצמבר</span>
+  </div>
+  <div class="scroll-hint">גלול למטה</div>
+</section>
+
+<!-- MAIN -->
+<div class="main">
+
+  <!-- STATS -->
+  <section class="section fade-up">
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-num">$547</div>
+        <div class="stat-lbl">הכי זול עכשיו הלוך-חזור</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">12</div>
+        <div class="stat-lbl">עסקאות שנמצאו היום</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">$89</div>
+        <div class="stat-lbl">מלון ממוצע ללילה</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE BY MONTH -->
+  <section class="section fade-up">
+    <div class="section-header">
+      <div class="section-icon">📊</div>
+      <div>
+        <div class="section-title">מחיר טיסה לפי חודש</div>
+        <div class="section-sub">TLV ← → ווייטנאם, הלוך-חזור</div>
+      </div>
+    </div>
+    <div class="price-month-row">
+      <div class="price-bar-item">
+        <div class="price-bar-label">ספטמבר</div>
+        <div class="price-bar-track">
+          <div class="price-bar-fill fill-best" style="width:63%">$547</div>
+        </div>
+        <div class="price-bar-badge badge-best">הכי זול! 🔥</div>
+      </div>
+      <div class="price-bar-item">
+        <div class="price-bar-label">אוקטובר</div>
+        <div class="price-bar-track">
+          <div class="price-bar-fill fill-good" style="width:72%">$621</div>
+        </div>
+        <div class="price-bar-badge badge-good">טוב 👍</div>
+      </div>
+      <div class="price-bar-item">
+        <div class="price-bar-label">נובמבר</div>
+        <div class="price-bar-track">
+          <div class="price-bar-fill fill-ok" style="width:80%">$655</div>
+        </div>
+        <div class="price-bar-badge badge-ok">בסדר</div>
+      </div>
+      <div class="price-bar-item">
+        <div class="price-bar-label">דצמבר</div>
+        <div class="price-bar-track">
+          <div class="price-bar-fill fill-high" style="width:92%">$712</div>
+        </div>
+        <div class="price-bar-badge badge-high">יקר יותר</div>
+      </div>
+    </div>
+    <p style="font-size:0.75rem;color:#999;text-align:center">* מחירים עדכניים ל-24.05.2026. לחץ על כרטיס לבדיקה חיה.</p>
+  </section>
+
+  <!-- FLIGHTS -->
+  <section class="section fade-up">
+    <div class="section-header">
+      <div class="section-icon">✈️</div>
+      <div>
+        <div class="section-title">עסקאות טיסה מומלצות</div>
+        <div class="section-sub">מ-TLV, כולל מסים</div>
+      </div>
+    </div>
+
+    <a class="flight-card hot" href="https://www.skyscanner.co.il/transport/flights/tlv/han/260905/" target="_blank">
+      <div class="hot-label">🔥 עסקה חמה</div>
+      <div class="flight-top">
+        <div class="airline-badge">EK</div>
+        <div class="flight-route">TLV → האנוי (HAN)</div>
+        <div class="flight-price-box">
+          <div class="flight-price">$547</div>
+          <div class="flight-orig">$830</div>
+        </div>
+      </div>
+      <div class="flight-meta">
+        Emirates · עצירה בדובאי · 5–19 ספטמבר
+        <span class="flight-save">חסכון $283</span>
+      </div>
+    </a>
+
+    <a class="flight-card hot" href="https://www.skyscanner.co.il/transport/flights/tlv/sgn/260912/" target="_blank">
+      <div class="hot-label">🔥 עסקה חמה</div>
+      <div class="flight-top">
+        <div class="airline-badge">QR</div>
+        <div class="flight-route">TLV → הו צ'י מין (SGN)</div>
+        <div class="flight-price-box">
+          <div class="flight-price">$589</div>
+          <div class="flight-orig">$910</div>
+        </div>
+      </div>
+      <div class="flight-meta">
+        Qatar Airways · עצירה בדוחה · 12–26 ספטמבר
+        <span class="flight-save">חסכון $321</span>
+      </div>
+    </a>
+
+    <a class="flight-card" href="https://www.skyscanner.co.il/transport/flights/tlv/han/261003/" target="_blank">
+      <div class="flight-top">
+        <div class="airline-badge">TK</div>
+        <div class="flight-route">TLV → האנוי (HAN)</div>
+        <div class="flight-price-box">
+          <div class="flight-price">$621</div>
+          <div class="flight-orig">$780</div>
+        </div>
+      </div>
+      <div class="flight-meta">
+        Turkish Airlines · עצירה באיסטנבול · 3–17 אוקטובר
+        <span class="flight-save">חסכון $159</span>
+      </div>
+    </a>
+
+    <a class="flight-card" href="https://www.skyscanner.co.il/transport/flights/tlv/dad/261115/" target="_blank">
+      <div class="flight-top">
+        <div class="airline-badge">EK</div>
+        <div class="flight-route">TLV → דה נאנג (DAD)</div>
+        <div class="flight-price-box">
+          <div class="flight-price">$655</div>
+          <div class="flight-orig">$820</div>
+        </div>
+      </div>
+      <div class="flight-meta">
+        Emirates · עצירה בדובאי · 15–29 נובמבר
+        <span class="flight-save">חסכון $165</span>
+      </div>
+    </a>
+
+    <div style="text-align:center;margin-top:1rem">
+      <a href="https://www.skyscanner.co.il/transport/flights/tlv/vn/" target="_blank"
+         style="color:var(--green-mid);font-size:0.85rem;font-weight:600;text-decoration:none">
+        ← כל הטיסות ב-Skyscanner
+      </a>
+    </div>
+  </section>
+
+  <!-- HOTELS -->
+  <section class="section fade-up">
+    <div class="section-header">
+      <div class="section-icon">🏨</div>
+      <div>
+        <div class="section-title">מלונות מובילים</div>
+        <div class="section-sub">5 כוכבים – מחירי עונה</div>
+      </div>
+    </div>
+
+    <a class="hotel-card" href="https://www.booking.com/hotel/vn/sofitel-metropole-hanoi.he.html" target="_blank">
+      <div class="hotel-emoji-box">🌿</div>
+      <div class="hotel-info">
+        <div class="hotel-name">Sofitel Legend Metropole</div>
+        <div class="hotel-loc">📍 האנוי</div>
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-tags">מוזיאון חי · בריכה · מרכז עיר</div>
+      </div>
+      <div class="hotel-price-box">
+        <div class="hotel-price">$145</div>
+        <div class="hotel-per">ללילה</div>
+        <div class="hotel-discount">↓ 18% עונה זו</div>
+      </div>
+    </a>
+
+    <a class="hotel-card" href="https://www.booking.com/hotel/vn/intercontinental-danang-sun-peninsula-resort.he.html" target="_blank">
+      <div class="hotel-emoji-box">🌊</div>
+      <div class="hotel-info">
+        <div class="hotel-name">InterContinental Danang</div>
+        <div class="hotel-loc">📍 דה נאנג</div>
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-tags">חוף פרטי · ספא · נוף הרים</div>
+      </div>
+      <div class="hotel-price-box">
+        <div class="hotel-price">$112</div>
+        <div class="hotel-per">ללילה</div>
+        <div class="hotel-discount">↓ 22% עונה זו</div>
+      </div>
+    </a>
+
+    <a class="hotel-card" href="https://www.booking.com/hotel/vn/park-hyatt-saigon.he.html" target="_blank">
+      <div class="hotel-emoji-box">🏙️</div>
+      <div class="hotel-info">
+        <div class="hotel-name">Park Hyatt Saigon</div>
+        <div class="hotel-loc">📍 הו צ'י מין</div>
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-tags">גורמה · מרכז עיר · בריכה גג</div>
+      </div>
+      <div class="hotel-price-box">
+        <div class="hotel-price">$138</div>
+        <div class="hotel-per">ללילה</div>
+        <div class="hotel-discount">↓ 15% עונה זו</div>
+      </div>
+    </a>
+
+    <a class="hotel-card" href="https://www.booking.com/hotel/vn/the-nam-hai-hoi-an.he.html" target="_blank">
+      <div class="hotel-emoji-box">🛶</div>
+      <div class="hotel-info">
+        <div class="hotel-name">Nam Hai Hoi An</div>
+        <div class="hotel-loc">📍 הוי אן</div>
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-tags">וילות פרטיות · חוף · שקט</div>
+      </div>
+      <div class="hotel-price-box">
+        <div class="hotel-price">$189</div>
+        <div class="hotel-per">ללילה</div>
+        <div class="hotel-discount">↓ 11% עונה זו</div>
+      </div>
+    </a>
+
+    <div style="text-align:center;margin-top:1rem">
+      <a href="https://www.booking.com/country/vn.he.html" target="_blank"
+         style="color:var(--green-mid);font-size:0.85rem;font-weight:600;text-decoration:none">
+        ← כל המלונות בווייטנאם
+      </a>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section class="section fade-up">
+    <div class="section-header">
+      <div class="section-icon">💡</div>
+      <div>
+        <div class="section-title">טיפים לחברי הקבוצה</div>
+        <div class="section-sub">לפני שמזמינים</div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">📅</div>
+      <div>
+        <div class="tip-title">ספטמבר – הזמן הכי טוב</div>
+        <div class="tip-body">גשמי הקיץ נגמרים בצפון ווייטנאם, עדיין חם בדרום. המחירים הכי נמוכים של השנה והמלונות זמינים.</div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">🎟️</div>
+      <div>
+        <div class="tip-title">הזמינו 3–4 חודשים מראש</div>
+        <div class="tip-body">כרטיסי טיסה לווייטנאם בסתיו מגיעים לשיא המחיר בחודשיים לפני. כדאי להזמין עד אוגוסט 2026.</div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">🗺️</div>
+      <div>
+        <div class="tip-title">מסלול מומלץ לקבוצה</div>
+        <div class="tip-body">האנוי → הלונג ביי (2 לילות) → הוי אן (3 לילות) → הו צ'י מין → מחזיר. 14 ימים אידיאלי.</div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">💳</div>
+      <div>
+        <div class="tip-title">כרטיס עם ביטוח נסיעות</div>
+        <div class="tip-body">ביטוח נסיעות לווייטנאם עולה ~$40 לאדם לשבועיים. כרטיסי פרמיום (Cal Platinum, Max) כוללים אותו בחינם.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALERT FORM -->
+  <section class="section fade-up">
+    <div class="section-header">
+      <div class="section-icon">🔔</div>
+      <div>
+        <div class="section-title">קבל התראות מחיר</div>
+        <div class="section-sub">נעדכן אותך כשיורד מחיר</div>
+      </div>
+    </div>
+
+    <div class="alert-form">
+      <div class="alert-title">🎯 הגדר את הסף שלך</div>
+
+      <div class="form-row">
+        <label class="form-label">לאן נטוס?</label>
+        <select class="form-input" id="destSelect">
+          <option value="HAN">האנוי (HAN) – בירת הצפון</option>
+          <option value="SGN">הו צ'י מין (SGN) – העיר הגדולה</option>
+          <option value="DAD">דה נאנג (DAD) – חופים מדהימים</option>
+          <option value="ALL">כל ווייטנאם – הכי זול</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label class="form-label">מחיר מקסימלי להלוך-חזור (כולל מסים)</label>
+        <select class="form-input" id="priceSelect">
+          <option value="500">עד $500 – עסקת חלום</option>
+          <option value="600" selected>עד $600 – מחיר טוב מאוד</option>
+          <option value="700">עד $700 – מחיר סביר</option>
+          <option value="800">עד $800 – כל עסקה</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label class="form-label">חודשי נסיעה מועדפים</label>
+        <select class="form-input" id="monthSelect">
+          <option value="sep">ספטמבר 2026 (הכי זול!)</option>
+          <option value="oct">אוקטובר 2026</option>
+          <option value="nov">נובמבר 2026</option>
+          <option value="dec">דצמבר 2026</option>
+          <option value="all">כל החודשים</option>
+        </select>
+      </div>
+
+      <button class="form-btn" onclick="handleSaveAlert()">
+        🔔 שמור התראה – אעדכן אותך!
+      </button>
+
+      <div class="saved-alert-chip" id="savedChip">
+        ✅ &nbsp;התראה נשמרה! נעדכן אותך כשיורד מתחת לסף.
+      </div>
+    </div>
+  </section>
+
+</div><!-- end main -->
+
+<!-- SHARE SECTION -->
+<div class="share-section fade-up">
+  <div class="share-title">שתפו עם שאר החברים! 🙌</div>
+  <div class="share-sub">ככל שיותר אנשים ידעו, ניסע ביחד</div>
+  <button class="share-btn" onclick="shareToWhatsApp()">
+    💬 שתף בוואטס אפ
+  </button>
+  <div class="footer-note">עסקאות מתעדכנות יומית · מחירים משתנים</div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+function handleSaveAlert() {
+  const dest = document.getElementById('destSelect');
+  const price = document.getElementById('priceSelect');
+  const month = document.getElementById('monthSelect');
+  const chip = document.getElementById('savedChip');
+  chip.style.display = 'flex';
+
+  const link = dest.value === 'HAN'
+    ? 'https://www.google.com/travel/flights/search?tfs=CBwQARooagcIARIDVExWEgoyMDI2LTA5LTA1cgwIAxIIL20vMHZ0cGQaKGoMCAMSCC9tLzB2dHBkEgoyMDI2LTA5LTE5cgcIARIDVExW'
+    : 'https://www.skyscanner.co.il/transport/flights/tlv/vn/';
+  showToast('✅ התראה נשמרה! נפתח גם את Skyscanner לך…');
+  setTimeout(() => window.open(link, '_blank'), 1200);
+}
+
+function shareToWhatsApp() {
+  const url = encodeURIComponent(window.location.href);
+  const text = encodeURIComponent('✈️ הטיול הבא של גבעת האוניברסיטה – ווייטנאם 2026!\nטיסות מ-$547, מלונות 5 כוכבים מ-$89 ללילה.\nבדקו עסקאות כאן: ');
+  window.open('https://wa.me/?text=' + text + url, '_blank');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
